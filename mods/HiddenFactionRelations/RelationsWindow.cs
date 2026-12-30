@@ -246,8 +246,8 @@ sealed class RelationsWindow(PopulationData population, HfrSettings settings, Ac
     /// </summary>
     UiNode Showing(FactionViewResult view)
     {
-        string noun = _query.HiddenOnly ? " hidden factions" : " factions";
-        string text = string.Create(CultureInfo.InvariantCulture, $"Showing {view.Rows.Count} / {view.Total}{noun}");
+        string noun = global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? (_query.HiddenOnly ? " скрытых фракций" : " фракций") : _query.HiddenOnly ? " hidden factions" : " factions";
+        string text = (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? string.Create(CultureInfo.InvariantCulture, $"Показано: {view.Rows.Count} из {view.Total}{noun}") : string.Create(CultureInfo.InvariantCulture, $"Showing {view.Rows.Count} / {view.Total}{noun}"));
         return Label("hfr-showing", text, UiLength.Fill, Colours.Ink);
     }
 

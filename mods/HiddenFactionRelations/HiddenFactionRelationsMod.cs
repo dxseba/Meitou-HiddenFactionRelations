@@ -20,6 +20,7 @@ public sealed class HiddenFactionRelationsMod : IMod
     /// </summary>
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         context.AddSettings(Settings);
 
         var window = new RelationsWindow(context.Population, Settings, context.Log);

@@ -1,0 +1,112 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Unknown origin"
+msgstr "Неизвестное происхождение"
+
+msgid "Enabled"
+msgstr "Включено"
+
+msgid "Turn the Hidden Factions window on or off"
+msgstr "Включите или выключите окно скрытых фракций"
+
+msgid "Auto-focus search on open"
+msgstr "При открытии переходить к поиску"
+
+msgid "Focus the Hidden Factions search box when the window opens"
+msgstr "Сосредоточьте окно поиска скрытых фракций, когда откроется окно"
+
+msgid "Search width"
+msgstr "Ширина поиска"
+
+msgid "Preferred Hidden Factions search box width in pixels"
+msgstr "Предпочтительная ширина поля поиска Hidden Factions в пикселях"
+
+msgid "Search height"
+msgstr "Высота поиска"
+
+msgid "Preferred Hidden Factions control height in pixels"
+msgstr "Предпочтительные скрытые фракции контролируют высоту в пикселях"
+
+msgid "Debug logging"
+msgstr "Отладочный журнал"
+
+msgid "Log the window's view changes"
+msgstr "Зарегистрируйте изменения зрения окна"
+
+msgid "Hidden Factions"
+msgstr "Скрытые фракции"
+
+msgid "Relation ascending"
+msgstr "Восходящая связь"
+
+msgid "Relation descending"
+msgstr "Связь нисходящая"
+
+msgid "Name A-Z"
+msgstr "Имя A-Z"
+
+msgid "Name Z-A"
+msgstr "Имя Z-A"
+
+msgid "Center"
+msgstr "Центр"
+
+msgid "HIDDEN FACTION RELATIONS"
+msgstr "СВЯЗАННЫЕ СООБЩЕНИЯ ФАКЦИИ"
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid "Player faction: "
+msgstr "Фракция игроков: "
+
+msgid "Search"
+msgstr "Поиск"
+
+msgid "Sort"
+msgstr "сортировать"
+
+msgid "Scope"
+msgstr "Область действия"
+
+msgid "Filter"
+msgstr "фильтр"
+
+msgid "Scope: hidden"
+msgstr "Область применения: скрытый"
+
+msgid "Scope: all"
+msgstr "Сфера охвата: все"
+
+msgid "Non-zero only: on"
+msgstr "Только без нуля: на"
+
+msgid "Non-zero only: off"
+msgstr "Скрывать нулевые: нет"
+
+msgid " hidden factions"
+msgstr " Скрытые фракции"
+
+msgid " factions"
+msgstr " фракции"
+
+msgid "TOTAL HIDDEN"
+msgstr "Полное укрытие"
+
+msgid "TOTAL SHOWN"
+msgstr "Полный показ"
+
+msgid "No hidden factions were available in the current world."
+msgstr "Никаких скрытых фракций в современном мире не было."
+
+msgid "No hidden factions match the current view."
+msgstr "Никакие скрытые фракции не соответствуют нынешнему взгляду."
+
+msgid "No factions with relation data were available in the current world."
+msgstr "Никаких фракций с данными о взаимоотношениях в современном мире не было."
+
+msgid "No factions match the current view."
+msgstr "Ни одна фракция не соответствует нынешней точке зрения."
